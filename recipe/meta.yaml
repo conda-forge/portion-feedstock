@@ -1,5 +1,5 @@
 {% set name = "portion" %}
-{% set version = "2.6.3" %}
+{% set version = "2.6.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 4dd6a68bb1cd7a553d9b1f556818708b973c4a8855244e0af79e2586bba5794e
+  sha256: 410996f1f09e80c02e5e8105d0753d5d65e787b4fd6b827f6950dcd05ea94908
 
 build:
   number: 0
